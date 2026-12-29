@@ -13,4 +13,5 @@ Route::get('/form_url', function () {
     return view('form');
 });
 
+
 Route::get('/{codigo}', [UrlController::class,'rediccionShortUrl']);

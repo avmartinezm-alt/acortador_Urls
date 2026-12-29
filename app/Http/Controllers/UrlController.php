@@ -26,7 +26,8 @@ class UrlController extends Controller
         $urls->original_url = $url;
         $urls->codigo_url = $codigo;
         $urls->save();
-        return url("/$codigo");
+        $enlace = url("/$codigo");
+        return view("result", ["enlace" => $enlace]);
     }
 
     public function rediccionShortUrl($codigo){
