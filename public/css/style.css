@@ -22,6 +22,9 @@ body{
     background-color: #B8CFB3;
     cursor: pointer;
     box-shadow: 0 5px 0 #686767, 0 2px 8px;
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
 }
 
 .button h1{
